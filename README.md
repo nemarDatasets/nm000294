@@ -156,3 +156,7 @@ Verbatim from the source:
 > Approved by the Ethics Committee of CHULN and CAML (Faculty of Medicine, University of Lisbon) with reference number: 245/19.
 
 Source: Zenodo record 5882500 'notes' field (https://zenodo.org/records/5882500).
+
+## Version 1.1.0 (2026-12-19)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`ffc83b78`): Fixes the 1e6x microvolt-to-volt unit scaling mismatch present in v1.0.0 and stores all EEG recordings losslessly as IEEE-754 float32 BrainVision via git-annex on nemar-s3. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.0.0 `*_scans.tsv` tables are archived under `sourcedata/scans-1.0.0/`.

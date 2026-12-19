@@ -24,8 +24,10 @@
 	"StimulusPresentation": {
 		"StimulusType": "visual",
 		"StimulusModalities": [
-			"visual"
+			"visual",
+			"auditory"
 		],
+		"PrimaryModality": "visual",
 		"Environment": "lab"
 	}
 }
