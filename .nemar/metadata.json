@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Farabbi2020: Motor-Imagery EEG dataset during robot-arm control",
-  "description": "Motor-imagery EEG recorded from 12 healthy, BCI-naive participants performing cued left- versus right-hand imagery to control a Baxter robot arm reaching toward objects. Each participant completed three sessions with first-person and third-person visual feedback conditions, giving 480 trials per subject. Data were recorded with a 32-channel LiveAmp system at 250 Hz and re-released in BIDS format via MOABB.",
-  "methods_description": "EEG was recorded with a 32-channel Brain Products LiveAmp and actiCAP active Ag/AgCl electrodes (10-20 montage) at 250 Hz. Each session had four motor-imagery runs (first-person training/online, third-person training/online) of 20 left and 20 right trials, plus a resting-state recording. Each trial had a 2 s baseline followed by 4 s of imagery, with visual feedback from the robot arm.",
+  "description": "Motor-imagery EEG recorded from 12 healthy, BCI-naive participants performing cued left- versus right-hand imagery to control a Baxter robot arm reaching toward objects. Each participant completed three sessions with first-person and third-person visual feedback conditions, giving 480 trials per subject. Data were recorded with a 32-channel EEG system at 250 Hz and re-released in BIDS format via MOABB.",
+  "methods_description": "EEG was acquired with a Brain Products LiveAmp 32 and actiCAP active Ag/AgCl electrodes (32 EEG channels plus 3 misc) at 250 Hz. Each session had four motor-imagery runs (first-person training/online and third-person training/online) plus a resting-state recording. Each run had 20 left-hand and 20 right-hand trials, and each trial had a 2 s baseline followed by 4 s of imagery with visual feedback.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -67,23 +67,22 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
     },
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "Motor imagery"
+      "term": "robot arm"
     },
     {
-      "term": "Robot arm control"
-    },
-    {
-      "term": "Neurorehabilitation"
+      "term": "neurorehabilitation"
     }
   ],
   "related_identifiers": [
@@ -119,16 +118,18 @@
     "eeg"
   ],
   "sizes": [
-    "5.69 GB (325 files)"
+    "7.58 GB (613 files)"
   ],
   "formats": [
-    ".edf",
+    ".eeg",
     ".gdf",
     ".json",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "210bbd7244ad3df22c357fd7115a140217bcd4a035c088220640da3d6f62dc74"
+  "source_hash": "8bd5fb0380417c0789536a342fa571cda87e7f8eb82c780f8a0725f71da459e8"
 }
